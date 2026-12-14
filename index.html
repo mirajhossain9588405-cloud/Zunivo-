@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZUNIVO - Digital Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">ZUNIVO</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#tools">Tools</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Everything You Need,<br>One Platform.</h1>
+
+        <p>Discover smart and free digital tools.</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search for a tool...">
+            <button type="button">Search</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="tools">
+            <h2>Explore Our Tools</h2>
+
+            <div class="tool-grid">
+
+                <a href="#pdf-tools" class="tool-card">
+                    <span>📄</span>
+                    <h3>PDF Tools</h3>
+                    <p>Manage your PDF files.</p>
+                </a>
+
+                <a href="#image-tools" class="tool-card">
+                    <span>🖼️</span>
+                    <h3>Image Tools</h3>
+                    <p>Edit and optimize images.</p>
+                </a>
+
+                <a href="#text-speech" class="tool-card">
+                    <span>🔊</span>
+                    <h3>Text to Speech</h3>
+                    <p>Convert text into audio.</p>
+                </a>
+
+                <a href="#qr-generator" class="tool-card">
+                    <span>🔳</span>
+                    <h3>QR Code Generator</h3>
+                    <p>Create your own QR codes.</p>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="pdf-tools" class="tool-section">
+            <h2>PDF Tools</h2>
+            <p>PDF tools are coming soon!</p>
+        </section>
+
+        <section id="image-tools" class="tool-section">
+            <h2>Image Tools</h2>
+            <p>Image tools are coming soon!</p>
+        </section>
+
+        <section id="text-speech" class="tool-section">
+            <h2>Text to Speech</h2>
+            <p>Text to Speech is coming soon!</p>
+        </section>
+
+        
+<section id="qr-generator" class="tool-section">
+    <h2>QR Code Generator</h2>
+    <p>Enter text or a website link to create your QR code.</p>
+
+    <input
+        type="text"
+        id="qrText"
+        placeholder="Enter text or URL..."
+    >
+
+    <button type="button" onclick="generateQR()">
+        Generate QR Code
+    </button>
+
+    <div id="qrOutput"></div>
+</section>
+              
+    </main>
+
+    <footer id="about">
+        <h3>ZUNIVO</h3>
+        <p>Your Digital World, One Platform.</p>
+        <p>© 2026 ZUNIVO. All rights reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
