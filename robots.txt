@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mirajhossain9588405-cloud.github.io/Zunivo-/sitemap.xml
